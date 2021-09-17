@@ -48,7 +48,7 @@ For onmouseout function, i just made background image to null and inclued defaul
 For this task i have used XMLHttpRequest (XHR) object to interact with github user API (https://api.github.com/) and then used some jquery to get the required information from the JSON.
 
 ## Github user finder UI :
-Basic UI where you can search the any github user account get some information.
+Basic UI where you can search the any github user account to get some information.
 
 ![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP4/Documentation/image8.png)
 
