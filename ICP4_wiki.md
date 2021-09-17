@@ -1,4 +1,3 @@
-# WEB ICP 4 WIKI 
 
 This ICP is about object-oriented JavaScript along with jQuery. 
 
@@ -48,11 +47,13 @@ For onmouseout function, i just made background image to null and inclued defaul
 
 For this task i have used XMLHttpRequest (XHR) object to interact with github user API (https://api.github.com/) and then used some jquery to get the required information from the JSON.
 
-## Github user finder UI :Basic UI where you can search the any github user account get some information.
+## Github user finder UI :
+Basic UI where you can search the any github user account get some information.
 
 ![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP4/Documentation/image8.png)
 
-## when the search happens :It displays the information that we requested for , eg : name , id , url for user account.
+## when the search happens :
+It displays the information that we requested for , eg : name , id , url for user account.
 
 ![](https://github.com/Manojdesetty/CS-490-002-WEB-MOBILE-PROGRAMMING/blob/main/Fall21%20web/ICP4/Documentation/image9.png)
 
